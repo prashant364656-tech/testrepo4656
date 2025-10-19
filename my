@@ -1,1 +1,6 @@
+Utilize services or GitHub Actions that fetch and display a new quote daily or randomly.
+Projects like github-readme-quotes or github-readme-daily-quotes offer this functionality. 
+You would typically embed an image URL provided by these services in your README.md.
+
+
 simple text saying Hello repofile.txt
